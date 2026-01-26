@@ -33,5 +33,4 @@ struct AlertSync{
     mutex isAlertInBorder;
 };
 
-
 #endif
